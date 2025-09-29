@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome - Login</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="left-section">
+        <img
+          src="your-image.jpg"
+          alt="Background Image"
+          class="background-image"
+        />
+      </div>
+
+      <div class="right-section">
+        <div class="form-container">
+          <h1>Welcome!</h1>
+
+          <form>
+            <div class="form-group">
+              <label for="username">User Name</label>
+              <div class="input-wrapper">
+                <input type="text" id="username" placeholder="Placeholder" />
+                <span class="eye-icon">👁</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="password">Password</label>
+              <div class="input-wrapper">
+                <input
+                  type="password"
+                  id="password"
+                  placeholder="Placeholder"
+                />
+                <span class="eye-icon" onclick="togglePassword()">👁</span>
+              </div>
+            </div>
+
+            <div class="terms">
+              <a href="#">Terms & Conditions</a>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Sign Up</button>
+            <button type="button" class="btn btn-secondary">Sign In</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function togglePassword() {
+        const passwordInput = document.getElementById('password');
+        passwordInput.type =
+          passwordInput.type === 'password' ? 'text' : 'password';
+      }
+    </script>
+  </body>
+</html>
